@@ -1,0 +1,9 @@
+[project]
+name = "rpsyolo"
+version = "0.1.0"
+description = "Rock Paper Scissors YOLO11n training, compile for Hailo-10H, and run in Raspberry Pi"
+
+[project.scripts]
+rps-prepare = "rpsyolo.prepare:main"
+rps-train = "rpsyolo.train:main"
+rps-compile = "rpsyolo.compile:main"

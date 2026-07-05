@@ -1,0 +1,11 @@
+hailo_dataflow_compiler-5.3.0-py3-none-linux_x86_64.whl
+ultralytics
+onnx
+pillow
+pyyaml
+kaggle
+pandas
+tqdm
+numpy==1.26.4
+matplotlib==3.5.2
+pyparsing==2.4.7
